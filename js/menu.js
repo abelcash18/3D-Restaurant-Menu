@@ -1,5 +1,9 @@
 var Menu = (function() {
 	
+	if ( typeof window.jQuery === 'undefined' ) {
+		throw new Error( 'jQuery is required for Menu.init()' );
+	}
+
 	var $container = $( '#rm-container' ),						
 		$cover = $container.find( 'div.rm-cover' ),
 		$middle = $container.find( 'div.rm-middle' ),
