@@ -178,6 +178,14 @@ a.rm-button-open,
 	text-shadow: 1px 1px 0 rgba(255,255,255,0.8);
 }
 
+/* Ensure the front face heading stays above overlapping 3D faces when opened */
+#rm-container.rm-open .rm-cover .rm-front .rm-content h3 {
+	position: relative;
+	z-index: 200; /* > rm-middle(50) and rm-right(60) */
+	transform: translateZ(1px); /* nudge into correct 3D stacking */
+}
+
+
 .rm-content h4 {
 	margin: 0 0 20px 0;
 	font-size: 16px;
